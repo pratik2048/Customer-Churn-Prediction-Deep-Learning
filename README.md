@@ -86,9 +86,4 @@ The trained ANN model predicts customer churn based on customer information. The
 
 This project demonstrates how Deep Learning and Artificial Neural Networks can be applied to customer churn prediction. It helps understand customer behavior and shows how machine learning techniques can support customer retention strategies.
 
-## Author
-
-Your Name
-
-GitHub: https://github.com/YOUR-USERNAME
 
