@@ -78,45 +78,6 @@ The model achieved the following test accuracy in the recorded experiment:
 
 Training and validation loss and accuracy graphs are used to visualize model performance.
 
-## Project Structure
-
-```text
-Customer-Churn-Prediction-Deep-Learning/
-│
-├── Churn_Modelling.csv
-├── Customer_Churn_Prediction.ipynb
-├── README.md
-└── requirements.txt
-```
-
-## Installation and Execution
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/YOUR-USERNAME/Customer-Churn-Prediction-Deep-Learning.git
-```
-
-2. Navigate to the project folder:
-
-```bash
-cd Customer-Churn-Prediction-Deep-Learning
-```
-
-3. Install the required libraries:
-
-```bash
-pip install -r requirements.txt
-```
-
-4. Open Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-5. Open `Customer_Churn_Prediction.ipynb` and run the cells.
-
 ## Results
 
 The trained ANN model predicts customer churn based on customer information. The model achieved approximately 86.15% test accuracy in the recorded experiment.
